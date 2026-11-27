@@ -65,19 +65,21 @@ $estado = $_GET['estado'] ?? '';
                 </div>
             <?php endif; ?>
 
-            <?php if ($estado === 'cantidad_invalida'): ?>
+            
+            <?php if ($estado === 'nombre_invalido'): ?>
                 <div class="mensaje error">
-                    La cantidad debe ser un número.
+                    El nombre debe contener entre
+                    3 y 50 caracteres.
                 </div>
             <?php endif; ?>
-            
-
-            <?php  if (($_GET['estado'] ?? '') === 'cantidad_invalida'): ?>
-            <div class="alerta-error">
-            La cantidad debe ser un número entero mayor o igual que cero.
-            </div>
-            /<?php endif;  ?>
-
+           
+            <?php if ($estado === 'cantidad_invalida'): ?>
+                <div class="mensaje error">
+                    La cantidad debe ser un número
+                    entero mayor o igual que cero.
+                </div>
+            <?php endif; ?>
+           
             <form action="guardar.php" method="POST">
                 <div class="campo">
                     <label for="nombre">
@@ -88,8 +90,6 @@ $estado = $_GET['estado'] ?? '';
                         type="text"
                         id="nombre"
                         name="nombre"
-                        minlength="3"
-                        maxlength="100"
                         placeholder="Ejemplo: Café"
                         required
                     >
@@ -105,7 +105,6 @@ $estado = $_GET['estado'] ?? '';
                         id="cantidad"
                         name="cantidad"
                         placeholder="Ejemplo: 10"
-                        min ="0"
                         required
                     >
                 </div>
@@ -192,7 +191,7 @@ $estado = $_GET['estado'] ?? '';
     </main>
 
     <footer>
-        U1. Planeación del proceso de desarrollo de software
+        U2. Desarrollo e integración continua
     </footer>
 </body>
 </html>

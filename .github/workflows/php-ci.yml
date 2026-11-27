@@ -1,4 +1,4 @@
-name: Pruebas automatizadas - Inventario
+name: Pruebas automatizadas - InventarioD
 
 on:
   push:
