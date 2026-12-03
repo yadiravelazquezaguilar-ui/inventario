@@ -27,14 +27,8 @@ body {
 
 .encabezado {
     padding: 36px 20px;
-    background: linear-gradient(
-        135deg,
-        var(--azul-oscuro),
-        var(--azul-principal),
-        var(--turquesa)
-    );
-    color: var(--blanco);
-}
+    background:#633208;
+   }
 
 .contenido-encabezado {
     width: min(1150px, 92%);
